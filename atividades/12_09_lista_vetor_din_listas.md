@@ -41,6 +41,7 @@ c) No TAD de vetor dinâmico, implemente uma função que permita remover um alu
 
 d) No TAD de vetor dinâmico, implemente uma função que permita buscar um aluno pelo nome e exibir suas informações. Caso o aluno seja encontrado, a função deve retornar o índice do aluno no vetor. Esse índice pode ser usado para acessar os dados do aluno no vetor, chamando a função `vd_acessa`, já implementada no TAD. Caso o aluno não seja encontrado, a função deve retornar o valor `-1`, indicando que o aluno não foi encontrado.
   > - O programa deve solicitar ao usuário o nome do aluno a ser buscado e exibir os dados correspondentes, caso o aluno seja encontrado.
+  > - **Dica:** utilize a função `strcmp` da biblioteca `<string.h>` para comparar os nomes dos alunos durante a busca. Essa função retorna `0` quando as strings comparadas são iguais.
 
 e) No programa cliente, implemente um menu de opções que permita ao usuário escolher entre as seguintes operações:
   1. Inserir um novo aluno        
