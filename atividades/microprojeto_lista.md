@@ -110,29 +110,15 @@ A ordem de apresentação poderá corresponder à ordem em que as palavras disti
 
 A implementação deverá ser modularizada. Recomenda-se criar funções específicas para as principais operações da lista.
 
-  -----------------------------------------------------------------------
-  Função sugerida                     Responsabilidade
-  ----------------------------------- -----------------------------------
-  `criar_lista()`                      Inicializar a lista vazia.
-
-  `buscar_palavra()`                   Verificar se determinada palavra já
-                                      está armazenada na lista.
-
-  `inserir_palavra()`                  Criar e inserir um novo nó na
-                                      lista.
-
-  `incrementar_frequencia()`           Atualizar a frequência de uma
-                                      palavra existente.
-
-  `contabilizar_palavras()`            Percorrer o documento, identificar
-                                      as palavras e atualizar a lista.
-
-  `imprimir_relatorio()`               Percorrer a lista e apresentar as
-                                      palavras e suas frequências.
-
-  `liberar_lista()`                    Liberar toda a memória alocada
-                                      dinamicamente para os nós.
-  -----------------------------------------------------------------------
+| Função sugerida | Responsabilidade |
+|-----------------|------------------|
+| `criar_lista()` | Inicializar a lista vazia. |
+| `buscar_palavra()` | Verificar se determinada palavra já está armazenada na lista. |
+| `inserir_palavra()` | Criar e inserir um novo nó na lista. |
+| `incrementar_frequencia()` | Atualizar a frequência de uma palavra existente. |
+| `contabilizar_palavras()` | Percorrer o documento, identificar as palavras e atualizar a lista. |
+| `imprimir_relatorio()` | Percorrer a lista e apresentar as palavras e suas frequências. |
+| `liberar_lista()` | Liberar toda a memória alocada dinamicamente para os nós. |
 
 As funções apresentadas são sugestões de organização. Você poderá propor outra divisão, desde que as responsabilidades estejam bem definidas e a implementação permaneça modularizada.
 
